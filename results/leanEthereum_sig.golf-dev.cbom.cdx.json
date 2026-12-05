@@ -1,0 +1,64 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:00b0dd1b-70c1-4267-be23-02be0c50407f",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-04T18:41:24.491Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "PROJECT486 Quantum Shield",
+          "version": "0.2.0",
+          "publisher": "PROJECT 486 Labs"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "subject",
+      "name": "leanEthereum_sig.golf-dev"
+    }
+  },
+  "components": [
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto/algorithm/sha-1",
+      "name": "SHA-1",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "executionEnvironment": "unknown",
+          "implementationPlatform": "unknown",
+          "certificationLevel": [
+            "none"
+          ],
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "nistQuantumSecurityLevel": 0
+        }
+      },
+      "properties": [
+        {
+          "name": "project486:quantum-status",
+          "value": "classically-broken"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "service/seed_demo.py",
+            "line": 104
+          },
+          {
+            "location": "service/tests/test_record_snapshot.py",
+            "line": 20
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:037f9cee-0983-403d-ae6a-059e0ac540e2",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-04T18:41:59.502Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "PROJECT486 Quantum Shield",
+          "version": "0.2.0",
+          "publisher": "PROJECT 486 Labs"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "subject",
+      "name": "ethereum_EthLib"
+    }
+  },
+  "components": [
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto/algorithm/bls-signatures-bls12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "executionEnvironment": "unknown",
+          "implementationPlatform": "unknown",
+          "certificationLevel": [
+            "none"
+          ],
+          "cryptoFunctions": [
+            "sign"
+          ],
+          "curve": "BLS12-381",
+          "nistQuantumSecurityLevel": 0
+        }
+      },
+      "properties": [
+        {
+          "name": "project486:quantum-status",
+          "value": "quantum-vulnerable"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "bindings/python/tests/bls/fixtures.py",
+            "line": 4
+          },
+          {
+            "location": "bindings/python/tests/bls/test_draft_operations.py",
+            "line": 5
+          },
+          {
+            "location": "bindings/python/tests/bls/test_draft_operations.py",
+            "line": 8
+          },
+          {
+            "location": "bindings/python/tests/bls/test_eth_aggregate_pubkeys.py",
+            "line": 6
+          },
+          {
+            "location": "bindings/python/tests/bls/test_eth_fast_aggregate_verify.py",
+            "line": 6
+          },
+          {
+            "location": "bindings/python/tests/bls/test_key_gen.py",
+            "line": 4
+          },
+          {
+            "location": "bindings/python/tests/bls/test_key_gen.py",
+            "line": 6
+          },
+          {
+            "location": "bindings/python/tests/bls/test_pairing.py",
+            "line": 6
+          },
+          {
+            "location": "bindings/python/tests/bls/test_pinned_vectors.py",
+            "line": 12
+          },
+          {
+            "location": "bindings/python/tests/bls/test_wycheproof.py",
+            "line": 10
+          },
+          {
+            "location": "bindings/python/tests/consensus/ssz_bytes.py",
+            "line": 7
+          },
+          {
+            "location": "bindings/python/tests/consensus/test_builder_api.py",
+            "line": 11
+          },
+          {
+            "location": "bindings/python/tests/consensus/test_builder_bids_gloas.py",
+            "line": 10
+          },
+          {
+            "location": "bindings/python/tests/consensus/test_honest_aggregation.py",
+            "line": 7
+          },
+          {
+            "location": "bindings/python/tests/consensus/test_honest_proposer.py",
+            "line": 8
+          },
+          {
+            "location": "bindings/python/tests/consensus/test_honest_validator.py",
+            "line": 7
+          },
+          {
+            "location": "bindings/python/tests/consensus/test_remote_signing_api.py",
+            "line": 12
+          },
+          {
+            "location": "bindings/python/tests/consensus/test_weak_subjectivity.py",
+            "line": 7
+          },
+          {
+            "location": "bindings/python/tests/errors/test_errors.py",
+            "line": 10
+          },
+          {
+            "location": "bindings/python/tests/kzg/fixtures.py",
+            "line": 6
+          },
+          {
+            "location": "bindings/python/tests/kzg/test_trusted_setup.py",
+            "line": 12
+          },
+          {
+            "location": "bindings/python/tests/threads/test_threads.py",
+            "line": 9
+          },
+          {
+            "location": "scripts/test_check_fixture_pins.py",
+            "line": 497
+          }
+        ]
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto/algorithm/ecdsa-secp256k1",
+      "name": "ECDSA secp256k1",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "executionEnvironment": "unknown",
+          "implementationPlatform": "unknown",
+          "certificationLevel": [
+            "none"
+          ],
+          "cryptoFunctions": [
+            "sign"
+          ],
+          "curve": "secp256k1",
+          "nistQuantumSecurityLevel": 0
+        }
+      },
+      "properties": [
+        {
+          "name": "project486:quantum-status",
+          "value": "quantum-vulnerable"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "bindings/python/tests/errors/test_errors.py",
+            "line": 10
+          },
+          {
+            "location": "bindings/python/tests/noise/test_noise.py",
+            "line": 10
+          },
+          {
+            "location": "bindings/python/tests/secp256k1/test_address.py",
+            "line": 7
+          },
+          {
+            "location": "bindings/python/tests/secp256k1/test_address.py",
+            "line": 10
+          },
+          {
+            "location": "bindings/python/tests/secp256k1/test_ecdh.py",
+            "line": 8
+          },
+          {
+            "location": "bindings/python/tests/secp256k1/test_encoding.py",
+            "line": 4
+          },
+          {
+            "location": "bindings/python/tests/secp256k1/test_recover.py",
+            "line": 6
+          },
+          {
+            "location": "bindings/python/tests/secp256k1/test_rejects.py",
+            "line": 8
+          },
+          {
+            "location": "bindings/python/tests/secp256k1/test_sign.py",
+            "line": 9
+          },
+          {
+            "location": "bindings/python/tests/secp256k1/test_verify.py",
+            "line": 6
+          }
+        ]
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto/algorithm/ecdsa",
+      "name": "ECDSA",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "executionEnvironment": "unknown",
+          "implementationPlatform": "unknown",
+          "certificationLevel": [
+            "none"
+          ],
+          "cryptoFunctions": [
+            "sign"
+          ],
+          "nistQuantumSecurityLevel": 0
+        }
+      },
+      "properties": [
+        {
+          "name": "project486:quantum-status",
+          "value": "quantum-vulnerable"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "bindings/python/tests/errors/test_errors.py",
+            "line": 10
+          },
+          {
+            "location": "bindings/python/tests/secp256r1/test_verify.py",
+            "line": 9
+          }
+        ]
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto/algorithm/kzg-polynomial-commitments",
+      "name": "KZG polynomial commitments",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "other",
+          "executionEnvironment": "unknown",
+          "implementationPlatform": "unknown",
+          "certificationLevel": [
+            "none"
+          ],
+          "cryptoFunctions": [
+            "sign"
+          ],
+          "curve": "BLS12-381",
+          "nistQuantumSecurityLevel": 0
+        }
+      },
+      "properties": [
+        {
+          "name": "project486:quantum-status",
+          "value": "quantum-vulnerable"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "bindings/python/tests/errors/test_errors.py",
+            "line": 10
+          },
+          {
+            "location": "bindings/python/tests/kzg/fixtures.py",
+            "line": 8
+          },
+          {
+            "location": "bindings/python/tests/kzg/test_blob_to_kzg_commitment.py",
+            "line": 6
+          },
+          {
+            "location": "bindings/python/tests/kzg/test_compute_blob_kzg_proof.py",
+            "line": 6
+          },
+          {
+            "location": "bindings/python/tests/kzg/test_compute_cells_and_kzg_proofs.py",
+            "line": 6
+          },
+          {
+            "location": "bindings/python/tests/kzg/test_compute_cells.py",
+            "line": 6
+          },
+          {
+            "location": "bindings/python/tests/kzg/test_compute_challenge.py",
+            "line": 6
+          },
+          {
+            "location": "bindings/python/tests/kzg/test_compute_kzg_proof.py",
+            "line": 6
+          },
+          {
+            "location": "bindings/python/tests/kzg/test_compute_verify_cell_kzg_proof_batch_challenge.py",
+            "line": 4
+          },
+          {
+            "location": "bindings/python/tests/kzg/test_recover_cells_and_kzg_proofs.py",
+            "line": 8
+          },
+          {
+            "location": "bindings/python/tests/kzg/test_rejections.py",
+            "line": 2
+          },
+          {
+            "location": "bindings/python/tests/kzg/test_trusted_setup.py",
+            "line": 12
+          },
+          {
+            "location": "bindings/python/tests/kzg/test_verify_blob_kzg_proof_batch.py",
+            "line": 6
+          },
+          {
+            "location": "bindings/python/tests/kzg/test_verify_blob_kzg_proof.py",
+            "line": 6
+          },
+          {
+            "location": "bindings/python/tests/kzg/test_verify_cell_kzg_proof_batch.py",
+            "line": 6
+          },
+          {
+            "location": "bindings/python/tests/kzg/test_verify_kzg_proof.py",
+            "line": 6
+          },
+          {
+            "location": "bindings/python/tests/transactions/test_network.py",
+            "line": 9
+          }
+        ]
+      }
+    }
+  ]
+}

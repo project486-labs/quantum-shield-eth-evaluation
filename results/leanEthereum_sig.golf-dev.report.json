@@ -1,0 +1,126 @@
+{
+  "tool": "PROJECT486 Quantum Shield",
+  "version": "0.2.0",
+  "generatedAt": "2026-12-04T18:41:24.176Z",
+  "kind": "project",
+  "subject": "leanEthereum_sig.golf-dev",
+  "profile": {
+    "dataShelfLifeYears": 10,
+    "systemLifetimeYears": 5,
+    "migrationYears": 3
+  },
+  "policy": "nist",
+  "grade": {
+    "score": 92,
+    "grade": "A",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 1,
+      "info": 0
+    },
+    "formula": "100 − Σ per rule: weight × (1 + 0.25 × extra occurrences, max 8); weights critical 35, high 15, medium 6, low 2, info 0. A ≥ 90, B ≥ 75, C ≥ 60, D ≥ 40, F < 40."
+  },
+  "summary": {
+    "total": 2,
+    "auto": 0,
+    "assisted": 0,
+    "manual": 2,
+    "bySeverity": {
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 1,
+      "info": 0
+    }
+  },
+  "findings": [
+    {
+      "id": "QS-CODE-SHA-1",
+      "title": "SHA-1 hashing (hashlib)",
+      "severity": "medium",
+      "baseSeverity": "medium",
+      "category": "hash",
+      "algorithm": "SHA-1",
+      "quantum": "classically-broken",
+      "hndl": false,
+      "plain": "SHA-1 is already unsafe today: Practical collisions (SHAttered, 2017); unsafe for signatures. (fine only for non-security uses such as cache keys)",
+      "recommendation": "SHA-256 / SHA-384",
+      "fixability": "manual",
+      "location": {
+        "file": "service/seed_demo.py",
+        "line": 104,
+        "column": 18,
+        "snippet": "commit = hashlib.sha1(f\"{row['track']}{row['login']}{row['sigma']}{row['hverify']}{row['hours_ago']}\".encode()).hexdigest()"
+      }
+    },
+    {
+      "id": "QS-CODE-SHA-1",
+      "title": "SHA-1 hashing (hashlib) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "hash",
+      "algorithm": "SHA-1",
+      "quantum": "classically-broken",
+      "hndl": false,
+      "plain": "SHA-1 is already unsafe today: Practical collisions (SHAttered, 2017); unsafe for signatures. (fine only for non-security uses such as cache keys) (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "SHA-256 / SHA-384",
+      "fixability": "manual",
+      "location": {
+        "file": "service/tests/test_record_snapshot.py",
+        "line": 20,
+        "column": 12,
+        "snippet": "return hashlib.sha1(json.dumps(value, sort_keys=True).encode()).hexdigest()"
+      }
+    }
+  ],
+  "fixes": [],
+  "assets": [
+    {
+      "kind": "algorithm",
+      "algorithm": "SHA-1",
+      "name": "SHA-1",
+      "functions": [
+        "digest"
+      ],
+      "occurrences": [
+        {
+          "file": "service/seed_demo.py",
+          "line": 104
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "SHA-1",
+      "name": "SHA-1",
+      "functions": [
+        "digest"
+      ],
+      "occurrences": [
+        {
+          "file": "service/tests/test_record_snapshot.py",
+          "line": 20
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "files": 174,
+    "scanned": 174,
+    "skipped": 0,
+    "bytes": 1200867,
+    "ms": 46,
+    "byKind": {
+      "code:py": 77,
+      "code:js": 1,
+      "config:caddy": 1,
+      "manifest:pypi": 1
+    },
+    "skippedByWalker": 0,
+    "truncated": false
+  },
+  "errors": [],
+  "context": "Data that must stay secret for 10 years, plus 3 years to migrate, needs protection until about 2039. NIST plans to deprecate quantum-vulnerable public-key algorithms after 2030 and disallow them after 2035 (NIST IR 8547, initial public draft). Traffic recorded today could still be sensitive when quantum attacks become possible, so key exchange is rated high."
+}

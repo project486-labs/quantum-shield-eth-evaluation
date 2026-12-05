@@ -1,0 +1,1775 @@
+{
+  "tool": "PROJECT486 Quantum Shield",
+  "version": "0.2.0",
+  "generatedAt": "2026-12-04T18:41:36.334Z",
+  "kind": "project",
+  "subject": "ethereum_EthLib",
+  "profile": {
+    "dataShelfLifeYears": 10,
+    "systemLifetimeYears": 5,
+    "migrationYears": 3
+  },
+  "policy": "nist",
+  "grade": {
+    "score": 80,
+    "grade": "B",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 52,
+      "info": 0
+    },
+    "formula": "100 − Σ per rule: weight × (1 + 0.25 × extra occurrences, max 8); weights critical 35, high 15, medium 6, low 2, info 0. A ≥ 90, B ≥ 75, C ≥ 60, D ≥ 40, F < 40."
+  },
+  "summary": {
+    "total": 52,
+    "auto": 0,
+    "assisted": 0,
+    "manual": 52,
+    "bySeverity": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 52,
+      "info": 0
+    }
+  },
+  "findings": [
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (py_ecc / blst BLS) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/bls/fixtures.py",
+        "line": 4,
+        "column": 1,
+        "snippet": "from py_ecc.bls import G2ProofOfPossession as RefBls"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (py_ecc / blst BLS) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/bls/test_draft_operations.py",
+        "line": 5,
+        "column": 1,
+        "snippet": "from py_ecc.bls import G2ProofOfPossession as RefBls"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (BLS module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/bls/test_draft_operations.py",
+        "line": 8,
+        "column": 1,
+        "snippet": ""
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (BLS module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/bls/test_eth_aggregate_pubkeys.py",
+        "line": 6,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import bls"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (BLS module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/bls/test_eth_fast_aggregate_verify.py",
+        "line": 6,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import bls"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (py_ecc / blst BLS) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/bls/test_key_gen.py",
+        "line": 4,
+        "column": 1,
+        "snippet": "from py_ecc.bls import G2ProofOfPossession as RefBls"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (BLS module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/bls/test_key_gen.py",
+        "line": 6,
+        "column": 1,
+        "snippet": ""
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (BLS module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/bls/test_pairing.py",
+        "line": 6,
+        "column": 1,
+        "snippet": ""
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (BLS module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/bls/test_pinned_vectors.py",
+        "line": 12,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import bls"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (BLS module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/bls/test_wycheproof.py",
+        "line": 10,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import bls"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (py_ecc / blst BLS) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/consensus/ssz_bytes.py",
+        "line": 7,
+        "column": 1,
+        "snippet": "from py_ecc.bls import G2ProofOfPossession"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (py_ecc / blst BLS) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/consensus/test_builder_api.py",
+        "line": 11,
+        "column": 1,
+        "snippet": "from py_ecc.bls import G2ProofOfPossession"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (py_ecc / blst BLS) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/consensus/test_builder_bids_gloas.py",
+        "line": 10,
+        "column": 1,
+        "snippet": "from py_ecc.bls import G2ProofOfPossession"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (py_ecc / blst BLS) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/consensus/test_honest_aggregation.py",
+        "line": 7,
+        "column": 1,
+        "snippet": "from py_ecc.bls import G2ProofOfPossession"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (py_ecc / blst BLS) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/consensus/test_honest_proposer.py",
+        "line": 8,
+        "column": 1,
+        "snippet": "from py_ecc.bls import G2ProofOfPossession"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (py_ecc / blst BLS) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/consensus/test_honest_validator.py",
+        "line": 7,
+        "column": 1,
+        "snippet": "from py_ecc.bls import G2ProofOfPossession"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (py_ecc / blst BLS) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/consensus/test_remote_signing_api.py",
+        "line": 12,
+        "column": 1,
+        "snippet": "from py_ecc.bls import G2ProofOfPossession"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (py_ecc / blst BLS) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/consensus/test_weak_subjectivity.py",
+        "line": 7,
+        "column": 1,
+        "snippet": "from py_ecc.bls import G2ProofOfPossession"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (BLS module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/errors/test_errors.py",
+        "line": 10,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import bls, kdf, kzg, secp256k1, secp256r1"
+      }
+    },
+    {
+      "id": "QS-CODE-ECDSA",
+      "title": "ECDSA signatures (P-256 module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "ECDSA",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/errors/test_errors.py",
+        "line": 10,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import bls, kdf, kzg, secp256k1, secp256r1"
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/errors/test_errors.py",
+        "line": 10,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import bls, kdf, kzg, secp256k1, secp256r1"
+      }
+    },
+    {
+      "id": "QS-CODE-SECP256K1",
+      "title": "ECDSA secp256k1 signatures (secp256k1 module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "secp256k1",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA secp256k1 is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/errors/test_errors.py",
+        "line": 10,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import bls, kdf, kzg, secp256k1, secp256r1"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (py_ecc / blst BLS) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/fixtures.py",
+        "line": 6,
+        "column": 1,
+        "snippet": "from py_ecc import optimized_bls12_381 as bls"
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/fixtures.py",
+        "line": 8,
+        "column": 1,
+        "snippet": ""
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/test_blob_to_kzg_commitment.py",
+        "line": 6,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import kzg"
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/test_compute_blob_kzg_proof.py",
+        "line": 6,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import kzg"
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/test_compute_cells_and_kzg_proofs.py",
+        "line": 6,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import kzg"
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/test_compute_cells.py",
+        "line": 6,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import kzg"
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/test_compute_challenge.py",
+        "line": 6,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import kzg"
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/test_compute_kzg_proof.py",
+        "line": 6,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import kzg"
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/test_compute_verify_cell_kzg_proof_batch_challenge.py",
+        "line": 4,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import kzg"
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/test_recover_cells_and_kzg_proofs.py",
+        "line": 8,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import kzg"
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/test_rejections.py",
+        "line": 2,
+        "column": 1,
+        "snippet": ""
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (BLS module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/test_trusted_setup.py",
+        "line": 12,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import bls, kzg"
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/test_trusted_setup.py",
+        "line": 12,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import bls, kzg"
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/test_verify_blob_kzg_proof_batch.py",
+        "line": 6,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import kzg"
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/test_verify_blob_kzg_proof.py",
+        "line": 6,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import kzg"
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/test_verify_cell_kzg_proof_batch.py",
+        "line": 6,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import kzg"
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/kzg/test_verify_kzg_proof.py",
+        "line": 6,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import kzg"
+      }
+    },
+    {
+      "id": "QS-CODE-SECP256K1",
+      "title": "ECDSA secp256k1 signatures (secp256k1 module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "secp256k1",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA secp256k1 is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/noise/test_noise.py",
+        "line": 10,
+        "column": 1,
+        "snippet": "from py_ecc.secp256k1 import secp256k1 as reference"
+      }
+    },
+    {
+      "id": "QS-CODE-SECP256K1",
+      "title": "ECDSA secp256k1 signatures (secp256k1 module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "secp256k1",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA secp256k1 is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/secp256k1/test_address.py",
+        "line": 7,
+        "column": 1,
+        "snippet": "from py_ecc.secp256k1 import secp256k1 as reference"
+      }
+    },
+    {
+      "id": "QS-CODE-SECP256K1",
+      "title": "ECDSA secp256k1 signatures (secp256k1 module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "secp256k1",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA secp256k1 is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/secp256k1/test_address.py",
+        "line": 10,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import secp256k1"
+      }
+    },
+    {
+      "id": "QS-CODE-SECP256K1",
+      "title": "ECDSA secp256k1 signatures (secp256k1 module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "secp256k1",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA secp256k1 is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/secp256k1/test_ecdh.py",
+        "line": 8,
+        "column": 1,
+        "snippet": ""
+      }
+    },
+    {
+      "id": "QS-CODE-SECP256K1",
+      "title": "ECDSA secp256k1 signatures (secp256k1 module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "secp256k1",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA secp256k1 is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/secp256k1/test_encoding.py",
+        "line": 4,
+        "column": 1,
+        "snippet": ""
+      }
+    },
+    {
+      "id": "QS-CODE-SECP256K1",
+      "title": "ECDSA secp256k1 signatures (secp256k1 module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "secp256k1",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA secp256k1 is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/secp256k1/test_recover.py",
+        "line": 6,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import secp256k1"
+      }
+    },
+    {
+      "id": "QS-CODE-SECP256K1",
+      "title": "ECDSA secp256k1 signatures (secp256k1 module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "secp256k1",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA secp256k1 is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/secp256k1/test_rejects.py",
+        "line": 8,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import secp256k1"
+      }
+    },
+    {
+      "id": "QS-CODE-SECP256K1",
+      "title": "ECDSA secp256k1 signatures (secp256k1 module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "secp256k1",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA secp256k1 is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/secp256k1/test_sign.py",
+        "line": 9,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import secp256k1"
+      }
+    },
+    {
+      "id": "QS-CODE-SECP256K1",
+      "title": "ECDSA secp256k1 signatures (secp256k1 module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "secp256k1",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA secp256k1 is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/secp256k1/test_verify.py",
+        "line": 6,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import secp256k1"
+      }
+    },
+    {
+      "id": "QS-CODE-ECDSA",
+      "title": "ECDSA signatures (P-256 module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "ECDSA",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/secp256r1/test_verify.py",
+        "line": 9,
+        "column": 1,
+        "snippet": "from ethlib.cryptography import secp256r1"
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (BLS module import) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/threads/test_threads.py",
+        "line": 9,
+        "column": 1,
+        "snippet": ""
+      }
+    },
+    {
+      "id": "QS-CODE-KZG",
+      "title": "KZG polynomial commitments in use (KZG commitments) — test code",
+      "severity": "low",
+      "baseSeverity": "low",
+      "category": "signature",
+      "algorithm": "KZG",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "KZG polynomial commitments are in use. Pairing-based commitments (e.g. EIP-4844 blobs); binding relies on discrete-log assumptions that Shor's algorithm breaks. (Found in test or example code, so it is rated low; confirm it is not used in production.)",
+      "recommendation": "Hash-based commitments (FRI / STARK-style)",
+      "fixability": "manual",
+      "location": {
+        "file": "bindings/python/tests/transactions/test_network.py",
+        "line": 9,
+        "column": 1,
+        "snippet": ""
+      }
+    },
+    {
+      "id": "QS-CODE-BLS12-381",
+      "title": "BLS signatures (BLS12-381) signatures (py_ecc / blst BLS)",
+      "severity": "low",
+      "baseSeverity": "medium",
+      "category": "signature",
+      "algorithm": "BLS12-381",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "BLS signatures (BLS12-381) is used for signatures. A future quantum computer could forge these signatures or recover the private key.",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required; Ethereum post-quantum research focuses on hash-based signatures with SNARK/STARK aggregation",
+      "fixability": "manual",
+      "location": {
+        "file": "scripts/test_check_fixture_pins.py",
+        "line": 497,
+        "column": 53,
+        "snippet": "test = (\"bindings/python/tests/test_c.py\", \"from py_ecc.bls import G2ProofOfPossession\\n\")"
+      }
+    }
+  ],
+  "fixes": [],
+  "assets": [
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/bls/fixtures.py",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/bls/test_draft_operations.py",
+          "line": 5
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/bls/test_draft_operations.py",
+          "line": 8
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/bls/test_eth_aggregate_pubkeys.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/bls/test_eth_fast_aggregate_verify.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/bls/test_key_gen.py",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/bls/test_key_gen.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/bls/test_pairing.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/bls/test_pinned_vectors.py",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/bls/test_wycheproof.py",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/consensus/ssz_bytes.py",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/consensus/test_builder_api.py",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/consensus/test_builder_bids_gloas.py",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/consensus/test_honest_aggregation.py",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/consensus/test_honest_proposer.py",
+          "line": 8
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/consensus/test_honest_validator.py",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/consensus/test_remote_signing_api.py",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/consensus/test_weak_subjectivity.py",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/errors/test_errors.py",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "ECDSA",
+      "name": "ECDSA",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/errors/test_errors.py",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/errors/test_errors.py",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/errors/test_errors.py",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/fixtures.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/fixtures.py",
+          "line": 8
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/test_blob_to_kzg_commitment.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/test_compute_blob_kzg_proof.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/test_compute_cells_and_kzg_proofs.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/test_compute_cells.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/test_compute_challenge.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/test_compute_kzg_proof.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/test_compute_verify_cell_kzg_proof_batch_challenge.py",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/test_recover_cells_and_kzg_proofs.py",
+          "line": 8
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/test_rejections.py",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/test_trusted_setup.py",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/test_trusted_setup.py",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/test_verify_blob_kzg_proof_batch.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/test_verify_blob_kzg_proof.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/test_verify_cell_kzg_proof_batch.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/kzg/test_verify_kzg_proof.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/noise/test_noise.py",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/secp256k1/test_address.py",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/secp256k1/test_address.py",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/secp256k1/test_ecdh.py",
+          "line": 8
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/secp256k1/test_encoding.py",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/secp256k1/test_recover.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/secp256k1/test_rejects.py",
+          "line": 8
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/secp256k1/test_sign.py",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/secp256k1/test_verify.py",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "ECDSA",
+      "name": "ECDSA",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/secp256r1/test_verify.py",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/threads/test_threads.py",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "KZG",
+      "name": "KZG polynomial commitments",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "bindings/python/tests/transactions/test_network.py",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "BLS12-381",
+      "name": "BLS signatures (BLS12-381)",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "scripts/test_check_fixture_pins.py",
+          "line": 497
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "files": 42213,
+    "scanned": 26104,
+    "skipped": 16109,
+    "bytes": 244905824,
+    "ms": 714,
+    "byKind": {
+      "code:c": 53,
+      "code:py": 586,
+      "manifest:pypi": 1
+    },
+    "skippedByWalker": 5,
+    "truncated": false
+  },
+  "errors": [],
+  "context": "Data that must stay secret for 10 years, plus 3 years to migrate, needs protection until about 2039. NIST plans to deprecate quantum-vulnerable public-key algorithms after 2030 and disallow them after 2035 (NIST IR 8547, initial public draft). Traffic recorded today could still be sensitive when quantum attacks become possible, so key exchange is rated high."
+}

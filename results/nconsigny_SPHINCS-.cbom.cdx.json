@@ -1,0 +1,131 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:01b61b6e-3270-409b-b0db-cf0f5fb8f12f",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-04T18:42:08.144Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "PROJECT486 Quantum Shield",
+          "version": "0.2.0",
+          "publisher": "PROJECT 486 Labs"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "subject",
+      "name": "nconsigny_SPHINCS-"
+    }
+  },
+  "components": [
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto/algorithm/ecdsa-secp256k1",
+      "name": "ECDSA secp256k1",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "executionEnvironment": "unknown",
+          "implementationPlatform": "unknown",
+          "certificationLevel": [
+            "none"
+          ],
+          "cryptoFunctions": [
+            "sign"
+          ],
+          "curve": "secp256k1",
+          "nistQuantumSecurityLevel": 0
+        }
+      },
+      "properties": [
+        {
+          "name": "project486:quantum-status",
+          "value": "quantum-vulnerable"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "legacy/script/send_userop.py",
+            "line": 213
+          },
+          {
+            "location": "legacy/script/send_userop.py",
+            "line": 237
+          },
+          {
+            "location": "legacy/script/send_userop.py",
+            "line": 288
+          },
+          {
+            "location": "legacy/script/send_userop.py",
+            "line": 411
+          },
+          {
+            "location": "script/deploy_safe_pq_ethrex.py",
+            "line": 99
+          },
+          {
+            "location": "script/send_userop_c13.py",
+            "line": 174
+          },
+          {
+            "location": "signers/signer-wasm/src/keygen.rs",
+            "line": 16
+          },
+          {
+            "location": "src/SphincsAccount.sol",
+            "line": 156
+          }
+        ]
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg/npm/noble-post-quantum",
+      "name": "@noble/post-quantum",
+      "version": "0.6.1",
+      "purl": "pkg:npm/%40noble/post-quantum@0.6.1",
+      "properties": [
+        {
+          "name": "project486:crypto-library",
+          "value": "true"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "signers/noble-slh-dsa/package.json",
+            "line": 12
+          }
+        ]
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg/cargo/k256",
+      "name": "k256",
+      "version": "0.13",
+      "purl": "pkg:cargo/k256@0.13",
+      "properties": [
+        {
+          "name": "project486:crypto-library",
+          "value": "true"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "signers/signer-wasm/Cargo.toml",
+            "line": 21
+          }
+        ]
+      }
+    }
+  ]
+}

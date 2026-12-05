@@ -1,0 +1,25 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:a5384248-2165-43b1-80e5-3a06abca8b69",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-04T18:41:24.018Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "PROJECT486 Quantum Shield",
+          "version": "0.2.0",
+          "publisher": "PROJECT 486 Labs"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "subject",
+      "name": "leanEthereum_leanVM"
+    }
+  },
+  "components": []
+}

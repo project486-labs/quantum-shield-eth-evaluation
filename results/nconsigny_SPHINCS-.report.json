@@ -1,0 +1,334 @@
+{
+  "tool": "PROJECT486 Quantum Shield",
+  "version": "0.2.0",
+  "generatedAt": "2026-12-04T18:42:07.563Z",
+  "kind": "project",
+  "subject": "nconsigny_SPHINCS-",
+  "profile": {
+    "dataShelfLifeYears": 10,
+    "systemLifetimeYears": 5,
+    "migrationYears": 3
+  },
+  "policy": "nist",
+  "grade": {
+    "score": 96,
+    "grade": "A",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 6,
+      "info": 1
+    },
+    "formula": "100 − Σ per rule: weight × (1 + 0.25 × extra occurrences, max 8); weights critical 35, high 15, medium 6, low 2, info 0. A ≥ 90, B ≥ 75, C ≥ 60, D ≥ 40, F < 40."
+  },
+  "summary": {
+    "total": 6,
+    "auto": 0,
+    "assisted": 0,
+    "manual": 6,
+    "bySeverity": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 6,
+      "info": 1
+    }
+  },
+  "findings": [
+    {
+      "id": "QS-CODE-SECP256K1",
+      "title": "ECDSA secp256k1 signatures (eth_account)",
+      "severity": "low",
+      "baseSeverity": "medium",
+      "category": "signature",
+      "algorithm": "secp256k1",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA secp256k1 is used for signatures. A future quantum computer could forge these signatures or recover the private key.",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "legacy/script/send_userop.py",
+        "line": 213,
+        "column": 12,
+        "snippet": "acct = Account.from_key(bytes.fromhex(ecdsa_privkey_hex))"
+      }
+    },
+    {
+      "id": "QS-CODE-SECP256K1",
+      "title": "ECDSA secp256k1 signatures (eth_account)",
+      "severity": "low",
+      "baseSeverity": "medium",
+      "category": "signature",
+      "algorithm": "secp256k1",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA secp256k1 is used for signatures. A future quantum computer could forge these signatures or recover the private key.",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "legacy/script/send_userop.py",
+        "line": 237,
+        "column": 12,
+        "snippet": "acct = Account.from_key(bytes.fromhex(ecdsa_key))"
+      }
+    },
+    {
+      "id": "QS-CODE-SECP256K1",
+      "title": "ECDSA secp256k1 signatures (eth_account)",
+      "severity": "low",
+      "baseSeverity": "medium",
+      "category": "signature",
+      "algorithm": "secp256k1",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA secp256k1 is used for signatures. A future quantum computer could forge these signatures or recover the private key.",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "script/deploy_safe_pq_ethrex.py",
+        "line": 99,
+        "column": 38,
+        "snippet": "self.node, self.acct = node, Account.from_key(key)"
+      }
+    },
+    {
+      "id": "QS-CODE-SECP256K1",
+      "title": "ECDSA secp256k1 signatures (eth_account)",
+      "severity": "low",
+      "baseSeverity": "medium",
+      "category": "signature",
+      "algorithm": "secp256k1",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA secp256k1 is used for signatures. A future quantum computer could forge these signatures or recover the private key.",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "script/send_userop_c13.py",
+        "line": 174,
+        "column": 12,
+        "snippet": "acct = Account.from_key(bytes.fromhex(ecdsa_key_hex))"
+      }
+    },
+    {
+      "id": "QS-CODE-SECP256K1",
+      "title": "ECDSA secp256k1 signatures (RustCrypto ECDSA)",
+      "severity": "low",
+      "baseSeverity": "medium",
+      "category": "signature",
+      "algorithm": "secp256k1",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA secp256k1 is used for signatures. A future quantum computer could forge these signatures or recover the private key.",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "signers/signer-wasm/src/keygen.rs",
+        "line": 16,
+        "column": 5,
+        "snippet": "use k256::ecdsa::SigningKey;"
+      }
+    },
+    {
+      "id": "QS-CODE-SECP256K1",
+      "title": "ECDSA secp256k1 signatures (OpenZeppelin ECDSA.recover)",
+      "severity": "low",
+      "baseSeverity": "medium",
+      "category": "signature",
+      "algorithm": "secp256k1",
+      "quantum": "quantum-vulnerable",
+      "hndl": false,
+      "plain": "ECDSA secp256k1 is used for signatures. A future quantum computer could forge these signatures or recover the private key.",
+      "recommendation": "ML-DSA (FIPS 204) or SLH-DSA (FIPS 205); keep classical signatures only where a hybrid/composite transition is required",
+      "fixability": "manual",
+      "location": {
+        "file": "src/SphincsAccount.sol",
+        "line": 156,
+        "column": 13,
+        "snippet": "ECDSA.tryRecoverCalldata(userOpHash, ecdsaSig);"
+      }
+    },
+    {
+      "id": "QS-DEP-PQ-LIBRARY",
+      "title": "Post-quantum capable library: @noble/post-quantum",
+      "severity": "info",
+      "category": "dependency",
+      "quantum": "quantum-resistant",
+      "plain": "@noble/post-quantum: ML-KEM / ML-DSA / SLH-DSA (pure JS). Good building block for migration.",
+      "recommendation": "Use it for new key establishment / signatures where interoperability allows.",
+      "fixability": "manual",
+      "location": {
+        "file": "signers/noble-slh-dsa/package.json",
+        "line": 12
+      },
+      "baseSeverity": "info"
+    }
+  ],
+  "fixes": [],
+  "assets": [
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "legacy/script/send_userop.py",
+          "line": 213
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "legacy/script/send_userop.py",
+          "line": 237
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "legacy/script/send_userop.py",
+          "line": 288
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "legacy/script/send_userop.py",
+          "line": 411
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "script/deploy_safe_pq_ethrex.py",
+          "line": 99
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "script/send_userop_c13.py",
+          "line": 174
+        }
+      ]
+    },
+    {
+      "kind": "library",
+      "name": "@noble/post-quantum",
+      "library": {
+        "ecosystem": "npm",
+        "name": "@noble/post-quantum",
+        "version": "0.6.1"
+      },
+      "occurrences": [
+        {
+          "file": "signers/noble-slh-dsa/package.json",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "kind": "library",
+      "name": "k256",
+      "library": {
+        "ecosystem": "cargo",
+        "name": "k256",
+        "version": "0.13"
+      },
+      "occurrences": [
+        {
+          "file": "signers/signer-wasm/Cargo.toml",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "signers/signer-wasm/src/keygen.rs",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "kind": "algorithm",
+      "algorithm": "secp256k1",
+      "name": "ECDSA secp256k1",
+      "functions": [
+        "sign"
+      ],
+      "occurrences": [
+        {
+          "file": "src/SphincsAccount.sol",
+          "line": 156
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "files": 403,
+    "scanned": 403,
+    "skipped": 0,
+    "bytes": 7627206,
+    "ms": 104,
+    "byKind": {
+      "code:py": 45,
+      "code:sol": 88,
+      "code:c": 71,
+      "manifest:cargo": 5,
+      "code:rust": 48,
+      "code:js": 5,
+      "manifest:npm": 2
+    },
+    "skippedByWalker": 8,
+    "truncated": false
+  },
+  "errors": [],
+  "context": "Data that must stay secret for 10 years, plus 3 years to migrate, needs protection until about 2039. NIST plans to deprecate quantum-vulnerable public-key algorithms after 2030 and disallow them after 2035 (NIST IR 8547, initial public draft). Traffic recorded today could still be sensitive when quantum attacks become possible, so key exchange is rated high."
+}
